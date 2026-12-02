@@ -1,0 +1,6 @@
+{
+  "name": "MatrixLab — LED Dither Studio",
+  "description": "Transform any image into a high-contrast 1-bit dithered LED matrix display with customizable dithering kernels, diode optics, and optical halation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
